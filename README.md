@@ -1,4 +1,4 @@
-# alibhaistravels.com
+# julfikerali.net
 
 A Jekyll blog, built and hosted free by GitHub Pages.
 
@@ -9,8 +9,8 @@ The site appears at https://julfikerali.github.io/alibhaistravels/ after a minut
 
 ## Add the domain later
 
-1. Buy alibhaistravels.com if you don't own it yet.
-2. In **Settings > Pages**, type `alibhaistravels.com` under **Custom domain** and save. Do this before step 3.
+1. Buy julfikerali.net if you don't own it yet.
+2. In **Settings > Pages**, type `julfikerali.net` under **Custom domain** and save. Do this before step 3.
 3. Where you bought the domain, open its DNS settings. Remove any existing A, AAAA or CNAME records for `@` and `www` that show a parking page (leave MX and TXT records alone), then add:
 
    | Type  | Name | Value                     |

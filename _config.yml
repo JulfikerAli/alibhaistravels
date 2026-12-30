@@ -1,8 +1,8 @@
 # The main settings for your site. Change the words after each colon.
-title: "Alibhai’s Travels"
-tagline: "Stories from the road, written down before I forget them."
-description: "A personal travel blog: stories from the road."
-author: "Alibhai"
+title: "Julfiker Ali"
+tagline: "Stories from the road"
+description: "Julfiker Ali’s personal travel blog: stories from the road."
+author: "Julfiker Ali"
 
 # Shown in the header. Leave "" to hide one.
 portrait: ""         # your photo, for example /assets/photos/me.jpg
