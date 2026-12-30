@@ -3,7 +3,7 @@ layout: default
 title: Places
 permalink: /places/
 ---
-<div class="page"><h1>Places</h1>
 {% assign groups = site.posts | where_exp: "p", "p.country" | group_by: "country" | sort: "name" %}
-{% for g in groups %}<section class="country"><h2>{{ g.name }}</h2><ul>{% for p in g.items %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% if p.place %}<span>{{ p.place }}</span>{% endif %}</li>{% endfor %}</ul></section>
-{% else %}<p>Places appear here once a story has a country.</p>{% endfor %}</div>
+<section class="panel"><h1>Places</h1>
+{% for g in groups %}<div class="country" id="{{ g.name | slugify }}"><h2>{{ g.name }}</h2><ul>{% for p in g.items %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% if p.place %}<span>{{ p.place }}</span>{% endif %}</li>{% endfor %}</ul></div>
+{% else %}<p>Places appear here once there’s a story from them.</p>{% endfor %}</section>

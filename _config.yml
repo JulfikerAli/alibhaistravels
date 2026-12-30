@@ -3,8 +3,14 @@ title: "Alibhai’s Travels"
 tagline: "Stories from the road, written down before I forget them."
 description: "A personal travel blog: stories from the road."
 author: "Alibhai"
-email: ""            # add your address to show an email link on the About page
+
+# Shown in the header. Leave "" to hide one.
+portrait: ""         # your photo, for example /assets/photos/me.jpg
+location: ""         # for example "Lisbon, Portugal"
+email: ""
 instagram: ""        # just the username, without the @
+facebook: ""         # just the username
+youtube: ""          # just the channel handle, without the @
 
 # You shouldn't need to change anything below here.
 permalink: /stories/:title/

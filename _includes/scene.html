@@ -1,4 +1,4 @@
-{%- comment -%} Drawn view used when a story has no photo. Options: coast, mountains, desert, forest, city {%- endcomment -%}
+{%- comment -%} Drawn view used when a story has no photo. Options: coast, mountains, desert, forest, city, train {%- endcomment -%}
 <svg class="scene" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
 {%- case include.name -%}
 {%- when "mountains" -%}
@@ -19,6 +19,10 @@
 <path fill="#5d8fa8" d="M0 170h46v-38h50v24h40V92h44v70h52v-32h48v44h52v-52h68v178H0z"/>
 <path fill="#12403c" d="M0 220h60v-30h54v44h46v-70l28-24 28 24v52h60v-28h56v40h68v72H0z"/>
 <path fill="#f6c443" d="M74 206h10v12H74zm18 0h10v12H92zm-18 24h10v12H74zm100-52h10v14h-10zm20 0h10v14h-10zm0 28h10v14h-10zm96 0h10v12h-10zm20 24h10v12h-10zm46 16h10v12h-10zM24 236h10v12H24z"/>
+{%- when "train" -%}
+<path fill="#bfe0ea" d="M0 0h400v300H0z"/><circle cx="262" cy="74" r="28" fill="#f6c443"/><path fill="#8fc0cf" d="M0 200 130 80l80 76 60-46 130 100v90H0z"/>
+<path fill="#1f6a5f" d="M0 196c120-50 260-30 400-6v110H0z"/><path fill="#c4553f" d="M60 186h84v32H60zm90 0h74q34 4 42 32H150z"/><path fill="#fff3cf" d="M72 194h16v11H72zm24 0h16v11H96zm24 0h14v11h-14zm42 0h16v11h-16zm24 0h16v11h-16zm24 0h14q14 3 20 11h-34z"/>
+<path fill="#e88a5d" fill-rule="evenodd" d="M0 218h400v82H0zM70 300v-32a30 28 0 0 1 60 0v32zm80 0v-32a30 28 0 0 1 60 0v32zm80 0v-32a30 28 0 0 1 60 0v32z"/><path fill="#12403c" d="M0 278c140-16 260-10 400 0v22H0z"/>
 {%- else -%}
 <path fill="#bfe0ea" d="M0 0h400v300H0z"/><circle cx="286" cy="84" r="32" fill="#f6c443"/>
 <path fill="#3f8fa6" d="M0 168h400v132H0z"/><path fill="#fff" d="m150 158 30-62v62zm36 0V84l34 74z"/><path fill="#c4553f" d="M140 163h90q-8 18-24 18h-44q-16 0-22-18z"/>

@@ -1,0 +1,8 @@
+---
+layout: default
+title: Stories
+permalink: /stories/
+---
+<section class="panel"><h1>Stories</h1>
+{% if site.posts.size > 0 %}<ol class="stories">{% for post in site.posts %}{% include story.html post=post %}{% endfor %}</ol>
+{% else %}<p>The first story is on its way.</p>{% endif %}</section>

@@ -1,0 +1,5 @@
+{%- comment -%} Collects every picture in assets/photos, apart from the portrait {%- endcomment -%}
+{%- assign photos = "" | split: "" -%}
+{%- for f in site.static_files -%}{%- assign ext = f.extname | downcase -%}
+{%- if f.path contains "/assets/photos/" and f.path != site.portrait -%}{%- if ext == ".jpg" or ext == ".jpeg" or ext == ".png" or ext == ".webp" or ext == ".gif" -%}{%- assign photos = photos | push: f -%}{%- endif -%}{%- endif -%}
+{%- endfor -%}

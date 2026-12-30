@@ -25,9 +25,9 @@ The site appears at https://julfikerali.github.io/alibhaistravels/ after a minut
 
 ## Change things
 
-- Site name, tagline, email, Instagram: `_config.yml`
-- About page: `about.md`
+- Site name, tagline, your photo, location and links: `_config.yml`
+- About text on the first page: `about.md`
 - Stories: one file each in `_posts`, named `YYYY-MM-DD-short-title.md`
-- Photos: `assets/photos`
+- Photos: `assets/photos` (every picture there also appears in the Gallery)
 
 The three sample stories explain publishing and photos. Delete them when you're ready.

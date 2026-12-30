@@ -1,0 +1,9 @@
+---
+layout: default
+title: Gallery
+permalink: /gallery/
+---
+{% include photos.html %}
+<section class="panel"><h1>Gallery</h1>
+{% if photos.size > 0 %}<ul class="gallery">{% for f in photos %}<li><a href="{{ f.path | relative_url }}"><img src="{{ f.path | relative_url }}" alt="{{ f.basename | replace: '-', ' ' | replace: '_', ' ' | escape }}" loading="lazy"></a></li>{% endfor %}</ul>
+{% else %}<p>The first photos are on their way.</p>{% endif %}</section>
