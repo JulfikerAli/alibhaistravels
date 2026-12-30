@@ -1,4 +1,4 @@
 ---
 layout: default
 ---
-<article class="page"><h1>{{ page.title }}</h1><div class="prose">{{ content }}</div></article>
+<article class="page"><h1>{{ page.title }}</h1><div class="prose">{% assign assets = "/assets/" | relative_url %}{% assign from = 'src="/assets/' %}{% assign to = 'src="' | append: assets %}{{ content | replace: from, to }}</div></article>

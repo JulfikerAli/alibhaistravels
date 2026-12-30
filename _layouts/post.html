@@ -7,7 +7,7 @@ layout: default
     <p class="when">{% if page.place %}{{ page.place }}{% if page.country %}, {{ page.country }}{% endif %}<br>{% endif %}<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time></p>
   </header>
   <div class="window wide">{% if page.photo %}<img src="{{ page.photo | relative_url }}" alt="{{ page.photo_description | escape }}">{% else %}{% include scene.html name=page.scene %}{% endif %}</div>
-  <div class="prose">{{ content }}</div>
+  <div class="prose">{% assign assets = "/assets/" | relative_url %}{% assign from = 'src="/assets/' %}{% assign to = 'src="' | append: assets %}{{ content | replace: from, to }}</div>
   <nav class="more" aria-label="More stories">
     {% if page.previous %}<a href="{{ page.previous.url | relative_url }}"><span>Earlier story</span>{{ page.previous.title }}</a>{% endif %}
     {% if page.next %}<a class="later" href="{{ page.next.url | relative_url }}"><span>Later story</span>{{ page.next.title }}</a>{% endif %}
