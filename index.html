@@ -1,0 +1,18 @@
+---
+layout: default
+home: true
+---
+<section class="hero" aria-label="Welcome"><span class="sun"></span>
+  <svg class="far" viewBox="0 0 1600 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path fill="#8fc0cf" d="M-200 470 40 300l150 90 230-190 260 210 180-110 240 150 220-170 300 190 180-70v300H-200z"/></svg>
+  <h1>{{ site.title }}</h1>
+  <svg class="mid" viewBox="0 0 1600 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path fill="#1f6a5f" d="M-300 470c260-60 420 20 700 0s460-70 760-20 460 30 760-10v200H-300z"/></svg>
+  <svg class="rail" viewBox="0 0 1600 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <g class="train"><path fill="#c4553f" d="M300 486h120v36H300zm126 0h120v36H426zm126 0h84q34 4 40 36H552z"/><path fill="#fff3cf" d="M312 494h18v12h-18zm28 0h18v12h-18zm28 0h18v12h-18zm28 0h14v12h-14zm42 0h18v12h-18zm28 0h18v12h-18zm28 0h18v12h-18zm28 0h14v12h-14zm42 0h18v12h-18zm28 0h18v12h-18zm28 0h22q12 4 16 12h-38z"/></g>
+    <path fill="#e88a5d" fill-rule="evenodd" d="M-300 522h2200v100H-300z{% for i in (0..21) %}{% assign x = i | times: 100 | minus: 280 %}M{{ x }} 622v-44a40 34 0 0 1 80 0v44z{% endfor %}"/>
+  </svg>
+  <svg class="near" viewBox="0 0 1600 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path fill="#12403c" d="M-400 590c200-50 380-10 640-14s420-34 700-6 500-20 1060 4v60H-400z"/></svg>
+</section>
+<p class="tagline">{{ site.tagline }}</p>
+{% if site.posts.size > 0 %}<ol class="stories">{% for post in site.posts %}{% include story.html post=post %}{% endfor %}</ol>
+{% else %}<p class="tagline">The first story is on its way.</p>{% endif %}
+<script src="{{ '/assets/js/window.js' | relative_url }}" defer></script>

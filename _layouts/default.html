@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#bfe0ea">
+<link rel="icon" href="{{ '/assets/icon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="preload" href="{{ '/assets/fonts/caprasimo.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+{% seo %}
+{% feed_meta %}
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+  {% unless page.home %}<a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>{% endunless %}
+  <nav aria-label="Main">
+    <a href="{{ '/' | relative_url }}"{% if page.home %} aria-current="page"{% endif %}>Stories</a>
+    <a href="{{ '/places/' | relative_url }}"{% if page.url == '/places/' %} aria-current="page"{% endif %}>Places</a>
+    <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
+  </nav>
+</header>
+<main id="main">{{ content }}</main>
+<footer><p>© {{ site.time | date: "%Y" }} {{ site.author }}</p><p><a href="{{ '/feed.xml' | relative_url }}">Follow by RSS</a></p></footer>
+</body>
+</html>

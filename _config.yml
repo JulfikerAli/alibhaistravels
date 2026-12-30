@@ -1,0 +1,17 @@
+# The main settings for your site. Change the words after each colon.
+title: "Alibhai’s Travels"
+tagline: "Stories from the road, written down before I forget them."
+description: "A personal travel blog: stories from the road."
+author: "Alibhai"
+email: ""            # add your address to show an email link on the About page
+instagram: ""        # just the username, without the @
+
+# You shouldn't need to change anything below here.
+permalink: /stories/:title/
+timezone: Europe/Lisbon
+lang: en
+plugins: [jekyll-feed, jekyll-sitemap, jekyll-seo-tag]
+exclude: [README.md]
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: post, scene: coast}

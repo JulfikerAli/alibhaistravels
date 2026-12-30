@@ -1,0 +1,27 @@
+{%- comment -%} Drawn view used when a story has no photo. Options: coast, mountains, desert, forest, city {%- endcomment -%}
+<svg class="scene" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+{%- case include.name -%}
+{%- when "mountains" -%}
+<path fill="#f3b9ae" d="M0 0h400v300H0z"/><circle cx="292" cy="82" r="30" fill="#fff"/>
+<path fill="#5d8fa8" d="M0 215 90 95l60 78 72-108 98 122 80-60v173H0z"/><path fill="#fff" d="m222 65-29 43 17-6 12 14 14-13 17 6z"/>
+<path fill="#1f6a5f" d="M0 235c70-40 130-30 200-5s130 15 200-20v90H0z"/><path fill="#12403c" d="M0 275c90-30 220-30 400 0v25H0z"/>
+{%- when "desert" -%}
+<path fill="#f6c443" d="M0 0h400v300H0z"/><circle cx="118" cy="104" r="38" fill="#fff3cf"/>
+<path fill="#e88a5d" d="M0 190c80-50 150-30 220-6s120 10 180-34v150H0z"/><path fill="#c4553f" d="M0 246c110-70 190-10 260 4s100-6 140-26v76H0z"/>
+<path fill="#12403c" d="M306 246v-74q0-9 9-9t9 9v22h8v-14q0-6 6-6t6 6v20q0 9-9 9h-11v37zM306 224h-9q-9 0-9-9v-16q0-6 6-6t6 6v11h6z"/>
+{%- when "forest" -%}
+<path fill="#d5e6c3" d="M0 0h400v300H0z"/><circle cx="90" cy="70" r="26" fill="#f6c443"/>
+<path fill="#7fb092" d="M0 170c100-50 260-50 400-10v140H0z"/>
+<path fill="#1f6a5f" d="m40 250 38-110 38 110zm85 10 44-135 44 135zm105-8 36-104 36 104zm80 10 42-126 42 126z"/>
+<path fill="#12403c" d="m-10 300 46-125 46 125zm90 0 34-92 34 92zm98 0 48-130 48 130zm108 0 34-88 34 88zm48 0 42-116 42 116z"/>
+{%- when "city" -%}
+<path fill="#23415f" d="M0 0h400v300H0z"/><circle cx="312" cy="66" r="24" fill="#f6c443"/>
+<path fill="#5d8fa8" d="M0 170h46v-38h50v24h40V92h44v70h52v-32h48v44h52v-52h68v178H0z"/>
+<path fill="#12403c" d="M0 220h60v-30h54v44h46v-70l28-24 28 24v52h60v-28h56v40h68v72H0z"/>
+<path fill="#f6c443" d="M74 206h10v12H74zm18 0h10v12H92zm-18 24h10v12H74zm100-52h10v14h-10zm20 0h10v14h-10zm0 28h10v14h-10zm96 0h10v12h-10zm20 24h10v12h-10zm46 16h10v12h-10zM24 236h10v12H24z"/>
+{%- else -%}
+<path fill="#bfe0ea" d="M0 0h400v300H0z"/><circle cx="286" cy="84" r="32" fill="#f6c443"/>
+<path fill="#3f8fa6" d="M0 168h400v132H0z"/><path fill="#fff" d="m150 158 30-62v62zm36 0V84l34 74z"/><path fill="#c4553f" d="M140 163h90q-8 18-24 18h-44q-16 0-22-18z"/>
+<path fill="#f3b9ae" d="M0 268c100-46 250-14 400-54v86H0z"/><path fill="#1f6a5f" d="M400 118c-40 4-60 34-70 66-8 24-24 30-44 42 46 8 80-4 114-12z"/>
+{%- endcase -%}
+</svg>

@@ -1,1 +1,33 @@
-# alibhaistravels
+# alibhaistravels.com
+
+A Jekyll blog, built and hosted free by GitHub Pages.
+
+## Turn the site on
+
+Go to **Settings > Pages**. Under **Branch**, choose `main` and `/ (root)`, then **Save**.
+The site appears at https://julfikerali.github.io/alibhaistravels/ after a minute or two.
+
+## Add the domain later
+
+1. Buy alibhaistravels.com if you don't own it yet.
+2. In **Settings > Pages**, type `alibhaistravels.com` under **Custom domain** and save. Do this before step 3.
+3. Where you bought the domain, open its DNS settings. Remove any existing A, AAAA or CNAME records for `@` and `www` that show a parking page (leave MX and TXT records alone), then add:
+
+   | Type  | Name | Value                     |
+   |-------|------|---------------------------|
+   | A     | @    | 185.199.108.153           |
+   | A     | @    | 185.199.109.153           |
+   | A     | @    | 185.199.110.153           |
+   | A     | @    | 185.199.111.153           |
+   | CNAME | www  | julfikerali.github.io |
+
+4. DNS changes can take up to a day. Once GitHub shows the domain check has passed, tick **Enforce HTTPS**.
+
+## Change things
+
+- Site name, tagline, email, Instagram: `_config.yml`
+- About page: `about.md`
+- Stories: one file each in `_posts`, named `YYYY-MM-DD-short-title.md`
+- Photos: `assets/photos`
+
+The three sample stories explain publishing and photos. Delete them when you're ready.
