@@ -11,7 +11,7 @@
 {%- for f in photos -%}{%- if f.path contains folder -%}{%- unless first -%}{%- assign first = f.path -%}{%- endunless -%}{%- assign url = f.path | relative_url -%}{%- assign shots = shots | append: url | append: "|" -%}{%- endif -%}{%- endfor -%}
 {%- unless cover -%}{%- assign cover = first -%}{%- endunless -%}
 <li><a href="{{ '/places/' | relative_url }}#{{ slug }}"{% if shots != "" %} class="has-photos" data-name="{{ c | escape }}" data-photos="{{ shots | escape }}"{% endif %}>
-<span class="cover">{% if cover %}<img src="{{ cover | relative_url }}" alt="">{% else %}{% include scene.html name="coast" %}{% endif %}</span>
+<span class="cover">{% if cover %}<img src="{{ cover | relative_url }}?v={{ site.time | date: "%s" }}" alt="">{% else %}{% include scene.html name="coast" %}{% endif %}</span>
 <span>{{ c }}{% if flag %}<img class="flag" src="{{ flag | relative_url }}" alt="">{% endif %}</span></a></li>
 {%- endfor -%}
 </ul>
