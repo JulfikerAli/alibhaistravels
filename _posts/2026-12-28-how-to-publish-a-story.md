@@ -1,7 +1,5 @@
 ---
 title: "Sample: how to publish a story"
-place: "Your place"
-country: "Your country"
 scene: desert
 summary: "Every story is one text file. Add a file, press Commit, and it's on your site a minute or two later."
 ---

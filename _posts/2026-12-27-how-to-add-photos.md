@@ -1,7 +1,5 @@
 ---
 title: "Sample: how to add photos"
-place: "Your place"
-country: "Another country"
 scene: mountains
 summary: "Use your own photo at the top of a story, or pick one of five drawn views when you don't have one."
 ---

@@ -26,6 +26,7 @@ The site appears at https://julfikerali.github.io/alibhaistravels/ after a minut
 ## Change things
 
 - Site name, tagline, your photo, location and links: `_config.yml`
+- Countries you have been to: the `countries` list in `_config.yml`
 - About text on the first page: `about.md`
 - Stories: one file each in `_posts`, named `YYYY-MM-DD-short-title.md`
 - Photos: `assets/photos` (every picture there also appears in the Gallery)

@@ -1,7 +1,5 @@
 ---
 title: "Sample: your first story goes here"
-place: "Your place"
-country: "Your country"
 scene: coast
 summary: "A page to show how your writing will look, with a few questions to get you started."
 ---

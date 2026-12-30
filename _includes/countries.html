@@ -1,0 +1,3 @@
+{%- comment -%} The list in _config.yml plus any country a story mentions {%- endcomment -%}
+{%- assign from_stories = site.posts | map: "country" | compact -%}
+{%- assign countries = site.countries | concat: from_stories | uniq -%}
