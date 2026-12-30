@@ -5,7 +5,7 @@ description: "Julfiker Ali’s personal travel blog: stories from the road."
 author: "Julfiker Ali"
 
 # Shown in the header. Leave "" to hide one.
-portrait: ""         # your photo, for example /assets/photos/me.jpg
+portrait: "/assets/photos/julfiker-ali.jpg"         # your photo, for example /assets/photos/me.jpg
 location: ""         # for example "Lisbon, Portugal"
 email: ""
 instagram: ""        # just the username, without the @
