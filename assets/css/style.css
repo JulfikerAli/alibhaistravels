@@ -71,7 +71,9 @@ a:hover{color:var(--brick)}
 .post .when{margin:.8rem 0 0}
 .wide{aspect-ratio:auto;height:clamp(14rem,48vh,28rem);margin:1.75rem 0}
 .prose{max-width:46rem}
-.prose>:first-child{margin-top:0}.prose>:last-child{margin-bottom:0}
+.about .prose{max-width:none;font-size:1.15rem;line-height:1.75}
+.about .prose p{margin:0 0 1.15em}
+.prose>:first-child{margin-top:0}.prose>:last-child,.about .prose p:last-child{margin-bottom:0}
 .post .prose{max-width:42rem;margin:0 auto;font-size:1.15rem;line-height:1.75}
 .page h1+.prose{margin-top:1rem}
 .prose ul,.prose ol{padding-left:1.4rem;margin:1em 0}
