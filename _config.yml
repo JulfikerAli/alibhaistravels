@@ -13,7 +13,7 @@ facebook: ""         # just the username
 youtube: ""          # just the channel handle, without the @
 
 # Countries you've been to. Countries from your stories are added automatically.
-countries: [Bangladesh, India, Singapore, Germany, Portugal]
+countries: [Portugal, India, Singapore, Germany, Bangladesh]
 
 # You shouldn't need to change anything below here.
 permalink: /stories/:title/
