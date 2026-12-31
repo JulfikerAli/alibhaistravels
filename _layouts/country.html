@@ -1,0 +1,21 @@
+---
+layout: default
+---
+{% include photos.html %}{% assign slug = page.title | slugify %}{% assign folder = "/assets/photos/" | append: slug | append: "/" %}{% assign stories = site.posts | where: "country", page.title %}
+<article class="panel land">
+  <header>
+    <span class="cover">{% include cover.html slug=slug %}</span>
+    <div><h1>{{ page.title }}{% include flag.html slug=slug %}</h1>{% if page.note %}<p>{{ page.note }}</p>{% endif %}</div>
+  </header>
+  <dl class="contact">
+    {% if page.capital %}<div><dt>Capital</dt><dd>{{ page.capital }}</dd></div>{% endif %}
+    {% if page.language %}<div><dt>Language</dt><dd>{{ page.language }}</dd></div>{% endif %}
+    {% if page.currency %}<div><dt>Currency</dt><dd>{{ page.currency }}</dd></div>{% endif %}
+  </dl>
+  <div class="prose">{{ content }}</div>
+</article>
+{% capture shots %}{% for f in photos %}{% if f.path contains folder %}<li><a href="{{ f.path | relative_url }}"><img src="{{ f.path | relative_url }}" alt="{{ page.title }}: {{ f.basename | replace: '-', ' ' | replace: '_', ' ' | escape }}" loading="lazy"></a></li>{% endif %}{% endfor %}{% endcapture %}
+{% if shots != "" %}<section class="panel"><h2>Photos</h2><ul class="gallery">{{ shots }}</ul></section>{% endif %}
+<section class="panel"><h2>My stories from {{ page.title }}</h2>
+{% if stories.size > 0 %}<ol class="stories">{% for post in stories %}{% include story.html post=post %}{% endfor %}</ol>{% else %}<p>Stories to come.</p>{% endif %}</section>
+<nav class="panel" aria-label="Other countries"><h2>Other countries</h2><ul class="chips">{% for g in site.guides %}{% if g.url != page.url %}<li><a href="{{ g.url | relative_url }}">{{ g.title }}</a></li>{% endif %}{% endfor %}</ul></nav>

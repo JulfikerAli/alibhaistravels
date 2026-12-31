@@ -1,0 +1,1 @@
+{%- assign flag_path = "/assets/flags/" | append: include.slug | append: ".svg" -%}{%- for f in site.static_files -%}{%- if f.path == flag_path -%}<img class="flag" src="{{ f.path | relative_url }}" alt="">{%- endif -%}{%- endfor -%}

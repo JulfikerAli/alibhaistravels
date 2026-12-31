@@ -13,12 +13,12 @@
 <body>
 <a class="skip" href="#main">Skip to the page</a>
 <div class="sheet">
-<header class="profile{% if page.layout == 'post' %} small{% endif %}">
+<header class="profile{% if page.layout == 'post' or page.layout == 'country' %} small{% endif %}">
   <div class="who">
     <a class="portrait" href="{{ '/' | relative_url }}" tabindex="-1" aria-hidden="true">{% if site.portrait and site.portrait != "" %}<img src="{{ site.portrait | relative_url }}" alt="">{% else %}{% include scene.html name="train" %}{% endif %}</a>
     <div>
       {% if page.url == '/' %}<h1 class="name">{{ site.title }}</h1>{% else %}<p class="name"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>{% endif %}
-      {% unless page.layout == 'post' %}<p class="line">{{ site.tagline }}</p>
+      {% unless page.layout == 'post' or page.layout == 'country' %}<p class="line">{{ site.tagline }}</p>
       {% if site.location and site.location != "" %}<p class="loc">{{ site.location }}</p>{% endif %}
       <ul class="links">
         {% if site.email and site.email != "" %}<li><a href="mailto:{{ site.email }}">Email</a></li>{% endif %}
@@ -32,7 +32,7 @@
   <nav class="tabs" aria-label="Main">
     <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>About</a>
     <a href="{{ '/stories/' | relative_url }}"{% if page.url == '/stories/' %} aria-current="page"{% elsif page.layout == 'post' %} aria-current="true"{% endif %}>Stories</a>
-    <a href="{{ '/places/' | relative_url }}"{% if page.url == '/places/' %} aria-current="page"{% endif %}>Places</a>
+    <a href="{{ '/places/' | relative_url }}"{% if page.url == '/places/' %} aria-current="page"{% elsif page.layout == 'country' %} aria-current="true"{% endif %}>Places</a>
     <a href="{{ '/gallery/' | relative_url }}"{% if page.url == '/gallery/' %} aria-current="page"{% endif %}>Gallery</a>
   </nav>
 </header>

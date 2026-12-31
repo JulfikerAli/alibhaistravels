@@ -5,5 +5,5 @@ permalink: /places/
 ---
 {% include countries.html %}
 <section class="panel"><h1>Places</h1>
-{% for c in countries %}{% assign stories = site.posts | where: "country", c %}<div class="country" id="{{ c | slugify }}"><h2>{{ c }}</h2>{% if stories.size > 0 %}<ul>{% for p in stories %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% if p.place %}<span>{{ p.place }}</span>{% endif %}</li>{% endfor %}</ul>{% else %}<p>Stories to come</p>{% endif %}</div>
+{% for c in countries %}{% assign stories = site.posts | where: "country", c %}<div class="country" id="{{ c | slugify }}">{% include country_url.html name=c %}<h2><a href="{{ link }}">{{ c }}</a></h2>{% if stories.size > 0 %}<ul>{% for p in stories %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% if p.place %}<span>{{ p.place }}</span>{% endif %}</li>{% endfor %}</ul>{% else %}<p>Stories to come</p>{% endif %}</div>
 {% else %}<p>Places appear here once there’s a story from them.</p>{% endfor %}</section>

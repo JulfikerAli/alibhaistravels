@@ -21,6 +21,10 @@ timezone: Europe/Lisbon
 lang: en
 plugins: [jekyll-feed, jekyll-sitemap, jekyll-seo-tag]
 exclude: [README.md]
+collections:
+  guides: {output: true, permalink: "/places/:name/"}
 defaults:
+  - scope: {path: "", type: guides}
+    values: {layout: country}
   - scope: {path: "", type: posts}
     values: {layout: post, scene: coast}

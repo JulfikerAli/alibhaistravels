@@ -1,18 +1,6 @@
-{%- comment -%} One round cover per country. Photos in assets/photos/<country>/ open full screen. {%- endcomment -%}
+{%- comment -%} One round cover per country, opening that country's page {%- endcomment -%}
 <ul class="highlights">
-{%- for c in countries -%}
-{%- assign slug = c | slugify -%}{%- assign folder = "/assets/photos/" | append: slug | append: "/" -%}
-{%- assign cover_start = "/assets/covers/" | append: slug | append: "." -%}{%- assign flag_path = "/assets/flags/" | append: slug | append: ".svg" -%}
-{%- assign cover = nil -%}{%- assign flag = nil -%}{%- assign shots = "" -%}{%- assign first = nil -%}
-{%- for f in site.static_files -%}
-{%- if f.path contains cover_start -%}{%- assign cover = f.path -%}{%- endif -%}
-{%- if f.path == flag_path -%}{%- assign flag = f.path -%}{%- endif -%}
-{%- endfor -%}
-{%- for f in photos -%}{%- if f.path contains folder -%}{%- unless first -%}{%- assign first = f.path -%}{%- endunless -%}{%- assign url = f.path | relative_url -%}{%- assign shots = shots | append: url | append: "|" -%}{%- endif -%}{%- endfor -%}
-{%- unless cover -%}{%- assign cover = first -%}{%- endunless -%}
-<li><a href="{{ '/places/' | relative_url }}#{{ slug }}"{% if shots != "" %} class="has-photos" data-name="{{ c | escape }}" data-photos="{{ shots | escape }}"{% endif %}>
-<span class="cover">{% if cover %}<img src="{{ cover | relative_url }}?v={{ site.time | date: "%s" }}" alt="">{% else %}{% include scene.html name="coast" %}{% endif %}</span>
-<span>{{ c }}{% if flag %}<img class="flag" src="{{ flag | relative_url }}" alt="">{% endif %}</span></a></li>
+{%- for c in countries -%}{%- assign slug = c | slugify -%}{% include country_url.html name=c %}
+<li><a href="{{ link }}"><span class="cover">{% include cover.html slug=slug %}</span><span>{{ c }}{% include flag.html slug=slug %}</span></a></li>
 {%- endfor -%}
 </ul>
-<script src="{{ '/assets/js/highlights.js' | relative_url }}" defer></script>
