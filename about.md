@@ -3,7 +3,7 @@ layout: home
 permalink: /
 ---
 
-I am a thirty-year-old travel enthusiast, born and raised in Bangladesh, currently living in Portugal.
+I am a travel enthusiast, born and raised in Bangladesh, currently living in Portugal.
 
 My life has been neither great in length nor in quality. Yet it holds a certain special value.
 
