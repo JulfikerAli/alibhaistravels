@@ -28,6 +28,7 @@ The site appears at https://julfikerali.github.io/alibhaistravels/ after a minut
 - Site name, tagline, your photo, location and links: `_config.yml`
 - Countries you have been to: the `countries` list in `_config.yml`
 - Highlight covers on the first page: a square picture named after the country, such as `assets/covers/portugal.jpg`
+- Book chapters: one file each in `_chapters`, numbered, such as `_chapters/01-i-me-myself.md`
 - Country pages: one file each in `_guides`, such as `_guides/portugal.md`
 - Photos on a country page: put them in a folder named after the country, such as `assets/photos/portugal/`
 - About text on the first page: `about.md`

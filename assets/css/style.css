@@ -66,6 +66,16 @@ a:hover{color:var(--brick)}
 .land h1 .flag{width:.8em;height:.6em;vertical-align:.02em;border-radius:4px}
 .land>header p{margin:.35rem 0 0;color:var(--leaf);font-size:1.15rem}
 .land .prose{max-width:none;margin-top:1.25rem;font-size:1.15rem;line-height:1.75}
+.book h2{font-size:clamp(1.5rem,4vw,2.2rem)}
+div.book{margin-top:1.25rem}
+.book p{margin:.4rem 0 .8rem;color:var(--leaf)}
+.chapters{list-style:none}
+.chapters li{display:grid;grid-template-columns:6.5rem 1fr;gap:0 1rem;padding:.4rem 0}
+.chapters span{color:var(--leaf)}
+.chapters a{font-weight:600}
+.from{margin:0 0 .5rem;font-size:1.1rem}
+.from+h1 span{display:block;font:400 1.25rem/1.6 Literata,Georgia,serif;color:var(--leaf)}
+.post.chapter .prose{margin-top:1.75rem}
 .stories{list-style:none}
 .story a{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:clamp(1rem,3vw,2rem);align-items:center;text-decoration:none;padding:1rem 0}
 .story:last-child a{padding-bottom:0}

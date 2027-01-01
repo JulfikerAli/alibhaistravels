@@ -1,0 +1,8 @@
+---
+layout: default
+title: "Ali Bhai: Roots & Routes"
+permalink: /stories/roots-and-routes/
+book_page: true
+---
+{% assign chapters = site.chapters | sort: "number" %}
+<section class="panel book"><h1>{{ site.book | escape }}</h1><p>My first book, chapter by chapter.</p>{% include chapters.html %}</section>

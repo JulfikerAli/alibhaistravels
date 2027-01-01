@@ -1,0 +1,10 @@
+---
+layout: default
+---
+{% assign chapters = site.chapters | sort: "number" %}{% assign before = page.number | minus: 1 %}{% assign after = page.number | plus: 1 %}
+<article class="panel post chapter">
+  <header><p class="from"><a href="{{ '/stories/roots-and-routes/' | relative_url }}">{{ site.book | escape }}</a></p>
+  <h1><span>Chapter {{ page.number }}</span>{{ page.title }}</h1></header>
+  <div class="prose">{{ content }}</div>
+  <nav class="more" aria-label="Chapters">{% for c in chapters %}{% if c.number == before %}<a href="{{ c.url | relative_url }}"><span>Previous chapter</span>{{ c.title }}</a>{% elsif c.number == after %}<a class="later" href="{{ c.url | relative_url }}"><span>Next chapter</span>{{ c.title }}</a>{% endif %}{% endfor %}</nav>
+</article>
