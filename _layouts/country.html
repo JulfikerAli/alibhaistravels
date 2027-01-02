@@ -16,6 +16,6 @@ layout: default
 </article>
 {% capture shots %}{% for f in photos %}{% if f.path contains folder %}<li><a href="{{ f.path | relative_url }}"><img src="{{ f.path | relative_url }}" alt="{{ page.title }}: {{ f.basename | replace: '-', ' ' | replace: '_', ' ' | escape }}" loading="lazy"></a></li>{% endif %}{% endfor %}{% endcapture %}
 {% if shots != "" %}<section class="panel"><h2>Photos</h2><ul class="gallery">{{ shots }}</ul></section>{% endif %}
-<section class="panel"><h2>My stories from {{ page.title }}</h2>
-{% if stories.size > 0 %}<ol class="stories">{% for post in stories %}{% include story.html post=post %}{% endfor %}</ol>{% else %}<p>Stories to come.</p>{% endif %}</section>
+{% if stories.size > 0 %}<section class="panel"><h2>My stories from {{ page.title }}</h2>
+<ol class="stories">{% for post in stories %}{% include story.html post=post %}{% endfor %}</ol></section>{% endif %}
 <nav class="panel" aria-label="Other countries"><h2>Other countries</h2><ul class="chips">{% for g in site.guides %}{% if g.url != page.url %}<li><a href="{{ g.url | relative_url }}">{{ g.title }}</a></li>{% endif %}{% endfor %}</ul></nav>

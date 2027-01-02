@@ -1,4 +1,5 @@
 ---
+published: false   # hidden sample; delete this line to show it
 title: "Sample: your first story goes here"
 scene: coast
 summary: "A page to show how your writing will look, with a few questions to get you started."

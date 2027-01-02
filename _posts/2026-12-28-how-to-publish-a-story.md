@@ -1,4 +1,5 @@
 ---
+published: false   # hidden sample; delete this line to show it
 title: "Sample: how to publish a story"
 scene: desert
 summary: "Every story is one text file. Add a file, press Commit, and it's on your site a minute or two later."

@@ -6,6 +6,6 @@ permalink: /stories/
 {% assign chapters = site.chapters | sort: "number" %}
 <section class="panel"><h1>Stories</h1>
 {% if chapters.size > 0 %}<div class="book"><h2><a href="{{ '/stories/roots-and-routes/' | relative_url }}">{{ site.book | escape }}</a></h2><p>My first book, chapter by chapter.</p>{% include chapters.html %}</div>{% endif %}</section>
-<section class="panel"><h2>Travel stories</h2>
-{% if site.posts.size > 0 %}<ol class="stories">{% for post in site.posts %}{% include story.html post=post %}{% endfor %}</ol>
-{% else %}<p>The first story is on its way.</p>{% endif %}</section>
+{% if site.posts.size > 0 %}<section class="panel"><h2>Travel stories</h2>
+<ol class="stories">{% for post in site.posts %}{% include story.html post=post %}{% endfor %}</ol>
+</section>{% endif %}

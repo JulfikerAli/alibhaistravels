@@ -25,7 +25,7 @@
         {% if site.instagram and site.instagram != "" %}<li><a href="https://www.instagram.com/{{ site.instagram }}/">Instagram</a></li>{% endif %}
         {% if site.facebook and site.facebook != "" %}<li><a href="https://www.facebook.com/{{ site.facebook }}">Facebook</a></li>{% endif %}
         {% if site.youtube and site.youtube != "" %}<li><a href="https://www.youtube.com/@{{ site.youtube }}">YouTube</a></li>{% endif %}
-        <li><a href="{{ '/feed.xml' | relative_url }}">Follow by RSS</a></li>
+        {% if site.posts.size > 0 %}<li><a href="{{ '/feed.xml' | relative_url }}">Follow by RSS</a></li>{% endif %}
       </ul>{% endunless %}
     </div>
   </div>
@@ -33,7 +33,7 @@
     <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>About</a>
     <a href="{{ '/stories/' | relative_url }}"{% if page.url == '/stories/' %} aria-current="page"{% elsif page.layout == 'post' or page.layout == 'chapter' or page.book_page %} aria-current="true"{% endif %}>Stories</a>
     <a href="{{ '/places/' | relative_url }}"{% if page.url == '/places/' %} aria-current="page"{% elsif page.layout == 'country' %} aria-current="true"{% endif %}>Places</a>
-    <a href="{{ '/gallery/' | relative_url }}"{% if page.url == '/gallery/' %} aria-current="page"{% endif %}>Gallery</a>
+    {% include photos.html %}{% if photos.size > 0 %}<a href="{{ '/gallery/' | relative_url }}"{% if page.url == '/gallery/' %} aria-current="page"{% endif %}>Gallery</a>{% endif %}
   </nav>
 </header>
 <main id="main">{{ content }}</main>

@@ -26,6 +26,7 @@ a:hover{color:var(--brick)}
 .name a{text-decoration:none}
 .line{font-size:1.15rem;line-height:1.45;margin:.6rem 0 0}
 .loc{margin:.15rem 0 0;color:var(--leaf)}
+
 .links{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
 .links a,.chips a{display:block;padding:.4rem 1rem;border-radius:9rem;background:var(--mist);text-decoration:none;font-size:1rem;line-height:1.5}
 .links a:hover,.chips a:hover{background:var(--sun);color:var(--pine)}
@@ -37,7 +38,7 @@ a:hover{color:var(--brick)}
 .small .portrait{width:3.5rem}.small .name{font-size:1.5rem}
 
 /* Panels */
-.counts{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;margin-top:.75rem}
+.counts{list-style:none;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:.75rem;margin-top:.75rem}
 .counts li{background:#fff;border-radius:1rem;padding:.7rem .5rem;text-align:center;line-height:1.3}
 .counts b{font:400 1.7rem/1 var(--display);margin-right:.25rem;vertical-align:-.08em}
 .panel{background:#fff;border-radius:var(--round);padding:var(--pad);margin-top:.75rem}
@@ -129,3 +130,4 @@ footer{text-align:center;padding:1.5rem 1rem 2rem}footer p{margin:0}
   .counts{gap:.5rem}.counts b{display:block;margin:0 0 .2rem}
   .story a{grid-template-columns:1fr}
 }
+.links:not(:has(li)){display:none}

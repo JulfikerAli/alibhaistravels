@@ -1,4 +1,5 @@
 ---
+published: false   # hidden sample; delete this line to show it
 title: "Sample: how to add photos"
 scene: mountains
 summary: "Use your own photo at the top of a story, or pick one of five drawn views when you don't have one."
