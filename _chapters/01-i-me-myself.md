@@ -1,6 +1,7 @@
 ---
 title: "I, Me, Myself"
 number: 1
+date: 2027-01-01 17:50:00 +0000
 slug: i-me-myself
 ---
 
